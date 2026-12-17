@@ -1,0 +1,19 @@
+.info-panel {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 320px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(26, 20, 37, 0.92);
+  color: #f3e9dc;
+  font-family: Georgia, serif;
+}
+
+.info-panel h2 {
+  margin: 0 0 8px;
+}
+
+.info-panel p {
+  margin: 0 0 16px;
+}
